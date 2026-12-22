@@ -2,7 +2,7 @@
 
 3D-рогалик на выживание с видом сверху. Играется прямо в браузере, ничего ставить не нужно.
 
-**[▶ Играть](https://raw.githack.com/EvgenIYcod/Rogue/main/index.html)** ([запасная ссылка](https://htmlpreview.github.io/?https://github.com/EvgenIYcod/Rogue/blob/main/index.html))
+**[▶ Играть](https://htmlpreview.github.io/?https://github.com/EvgenIYcod/Rogue/blob/main/index.html)** ([запасная ссылка](https://raw.githack.com/EvgenIYcod/Rogue/main/index.html))
 
 Можно и без интернета: скачай [`index.html`](index.html) и открой двойным кликом.
 
