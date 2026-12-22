@@ -1,0 +1,17 @@
+{
+  "name": "nedra",
+  "version": "0.1.0",
+  "private": true,
+  "description": "НЕДРА — 3D-рогалик на выживание с видом сверху",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve"
+  },
+  "devDependencies": {
+    "@fontsource/fira-sans-condensed": "^5.3.1",
+    "@fontsource/russo-one": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}
